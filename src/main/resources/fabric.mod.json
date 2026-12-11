@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "local_ai_scanner",
+  "version": "${version}",
+  "name": "Local AI Scanner",
+  "description": "Client-side local search, activity heuristics, and outline overlay for single-player testing.",
+  "authors": ["Local AI Scanner"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.localaiscanner.LocalAiScannerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/local_ai_scanner/icon.png"
+}
